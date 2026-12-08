@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Строгое возрастание" id="algorithm">
+    <mxGraphModel grid="1" page="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="a" vertex="1" parent="1" value="Начало" style="ellipse;whiteSpace=wrap;html=0;fontFamily=DejaVu Sans;fontSize=12;">
+          <mxGeometry as="geometry" x="237.67" y="18.0" width="104.65" height="38.18" />
+        </mxCell>
+        <mxCell id="b" vertex="1" parent="1" value="Ввести n и элементы" style="shape=parallelogram;whiteSpace=wrap;html=0;fontFamily=DejaVu Sans;fontSize=12;">
+          <mxGeometry as="geometry" x="123.08" y="83.19" width="333.84" height="54.0" />
+        </mxCell>
+        <mxCell id="c" vertex="1" parent="1" value="i = 1" style="rounded=0;whiteSpace=wrap;html=0;fontFamily=DejaVu Sans;fontSize=12;">
+          <mxGeometry as="geometry" x="262.0" y="164.19" width="56.0" height="36.0" />
+        </mxCell>
+        <mxCell id="d" vertex="1" parent="1" value="i &lt; n?" style="rhombus;whiteSpace=wrap;html=0;fontFamily=DejaVu Sans;fontSize=12;">
+          <mxGeometry as="geometry" x="228.0" y="227.19" width="124.0" height="54.0" />
+        </mxCell>
+        <mxCell id="e" vertex="1" parent="1" value="a[i] &gt; a[i − 1]?" style="rhombus;whiteSpace=wrap;html=0;fontFamily=DejaVu Sans;fontSize=12;">
+          <mxGeometry as="geometry" x="18.0" y="318.19" width="232.0" height="54.0" />
+        </mxCell>
+        <mxCell id="f" vertex="1" parent="1" value="i = i + 1" style="rounded=0;whiteSpace=wrap;html=0;fontFamily=DejaVu Sans;fontSize=12;">
+          <mxGeometry as="geometry" x="253.5" y="461.19" width="77.0" height="36.0" />
+        </mxCell>
+        <mxCell id="t" vertex="1" parent="1" value="Вывести 1" style="shape=parallelogram;whiteSpace=wrap;html=0;fontFamily=DejaVu Sans;fontSize=12;">
+          <mxGeometry as="geometry" x="308.58" y="385.19" width="192.84" height="54.0" />
+        </mxCell>
+        <mxCell id="u" vertex="1" parent="1" value="Вывести 0" style="shape=parallelogram;whiteSpace=wrap;html=0;fontFamily=DejaVu Sans;fontSize=12;">
+          <mxGeometry as="geometry" x="34.58" y="452.19" width="192.84" height="54.0" />
+        </mxCell>
+        <mxCell id="z" vertex="1" parent="1" value="Конец" style="ellipse;whiteSpace=wrap;html=0;fontFamily=DejaVu Sans;fontSize=12;">
+          <mxGeometry as="geometry" x="202.92" y="533.19" width="96.16" height="38.18" />
+        </mxCell>
+        <mxCell id="edge0" edge="1" parent="1" source="a" target="b" value="" style="endArrow=block;rounded=1;fontSize=10;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge1" edge="1" parent="1" source="b" target="c" value="" style="endArrow=block;rounded=1;fontSize=10;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge2" edge="1" parent="1" source="c" target="d" value="" style="endArrow=block;rounded=1;fontSize=10;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge3" edge="1" parent="1" source="d" target="e" value="Да" style="endArrow=block;rounded=1;fontSize=10;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge4" edge="1" parent="1" source="d" target="t" value="Нет" style="endArrow=block;rounded=1;fontSize=10;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge5" edge="1" parent="1" source="e" target="f" value="Да" style="endArrow=block;rounded=1;fontSize=10;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge6" edge="1" parent="1" source="e" target="u" value="Нет" style="endArrow=block;rounded=1;fontSize=10;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge7" edge="1" parent="1" source="f" target="d" value="" style="endArrow=block;rounded=1;fontSize=10;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge8" edge="1" parent="1" source="t" target="z" value="" style="endArrow=block;rounded=1;fontSize=10;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="364.46" y="487.39" />
+              <mxPoint x="311.69" y="527.88" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge9" edge="1" parent="1" source="u" target="z" value="" style="endArrow=block;rounded=1;fontSize=10;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
