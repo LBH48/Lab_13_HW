@@ -1,7 +1,6 @@
 #define _CRT_SECURE_NO_WARNINGS
 #include <stdio.h>
 #include <stdlib.h>
-#include <stdint.h>
 #ifdef _WIN32
 #include <windows.h>
 #endif
@@ -12,10 +11,11 @@ int main(void)
     SetConsoleOutputCP(CP_UTF8);
 #endif
     int n, count = 0;
+    int *array;
     long long sum = 0;
     puts("Введите длину массива:");
-    if (scanf("%d", &n) != 1 || n <= 0 || (size_t)n > SIZE_MAX / sizeof(int)) return 1;
-    int *array = malloc((size_t)n * sizeof(int));
+    if (scanf("%d", &n) != 1 || n <= 0) return 1;
+    array = calloc(n, sizeof *array);
     if (array == NULL) return 1;
     puts("Введите элементы:");
     for (int i = 0; i < n; i++) {
@@ -24,7 +24,7 @@ int main(void)
             return 1;
         }
     }
-    for (size_t i = 1; i < (size_t)n; i += 2) {
+    for (int i = 1; i < n; i += 2) {
         if (array[i] > 0) {
             sum += array[i];
             count++;

@@ -13,6 +13,4 @@
 
 Для запуска откройте `Lab14.slnx` в Visual Studio. [Задание](https://olgmina.gitverse.site/course-c/homework/hw14/) · [Реализация функции](main.c)
 
-[Блок-схема в draw.io](flowchart.drawio)
-
 ![Блок-схема](flowchart.svg)
